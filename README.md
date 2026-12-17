@@ -96,8 +96,3 @@ Infrastructure monitoring plays an important role in maintaining visibility acro
 
 By adopting structured infrastructure monitoring management practices, businesses can improve operational awareness, identify infrastructure issues, and support more effective IT management.
 
-## About
-
-Fullhouse Technologies LLC provides enterprise infrastructure monitoring, observability, monitoring platform administration, and optimization services. The company works with IT teams to improve visibility and operational performance across complex infrastructure environments.
-
-Website: https://fhtechllc.com/
